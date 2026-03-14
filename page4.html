@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Summer Destinations</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #ffe0b2, #ffcc80);
+}
+
+/* Header */
+header{
+    background: linear-gradient(to right, #ff6f00, #ff9800);
+    color:white;
+    padding:25px;
+    text-align:center;
+    font-size:28px;
+    letter-spacing:2px;
+}
+
+/* Navbar */
+nav{
+    background:#333;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:10px 18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#ff9800;
+    border-radius:5px;
+}
+
+/* Hero Section */
+.hero{
+    background: url('winterimage.jpeg') no-repeat center/cover;
+    height:300px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-shadow:2px 2px 5px black;
+    font-size:35px;
+    font-weight:bold;
+}
+
+/* Section Title */
+.section-title{
+    text-align:center;
+    margin:40px 0 20px;
+    font-size:30px;
+    color:#e65100;
+}
+
+/* Cards Container */
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    padding:20px;
+}
+
+/* Card Design */
+.card{
+    width:280px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card-content h3{
+    color:#ff6f00;
+    margin-bottom:10px;
+}
+
+.card-content p{
+    font-size:14px;
+    margin-bottom:10px;
+}
+
+.card-content a{
+    text-decoration:none;
+    color:white;
+    background:#ff9800;
+    padding:6px 12px;
+    border-radius:5px;
+    font-size:14px;
+}
+
+.card-content a:hover{
+    background:#e65100;
+}
+
+/* Footer */
+footer{
+    margin-top:40px;
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+</head>
+<body>
+
+<header>Travelling Agency</header>
+
+<nav>
+<a href="page1.html">Home</a>
+<a href="page2.html">Summer</a>
+<a href="page3.html">Winter</a>
+<a href="page4.html">Spring</a>
+<a href="page1.html#About">About</a>
+<a href="page1.html#Contact">Contact</a>
+</nav>
+
+<div class="hero">
+Explore Beautiful Spring Destinations
+</div>
+
+<h2 class="section-title">Top Spring Places in India</h2>
+
+<div class="container">
+
+<div class="card">
+<img src="kashmir.jpeg" alt="kashimar">
+<div class="card-content">
+<h3>kashmir</h3>
+<p>Snow-capped peaks, serene lakes, and heavenly landscapes.</p>
+<a href="https://en.wikipedia.org/wiki/kashmir" target="_blank">Explore</a>
+</div>
+</div>
+
+<div class="card">
+<img src="valley of flowers.webp" alt="valley of flowers">
+<div class="card-content">
+<h3>Valley of flowers</h3>
+<p>Colorful alpine blooms and breathtaking mountain beauty.</p>
+<a href="https://en.wikipedia.org/wiki/valley_of_flowers" target="_blank">Explore</a>
+</div>
+</div>
+
+<div class="card">
+<img src="munner.jpeg" alt="munner">
+<div class="card-content">
+<h3>Munner</h3>
+<p>Lush tea gardens, misty hills, and peaceful greenery.</p>
+<a href="https://en.wikipedia.org/wiki/Munner" target="_blank">Explore</a>
+</div>
+</div>
+
+<div class="card">
+<img src="darjeeling.jpeg" alt="darjeeling">
+<div class="card-content">
+<h3>Darjeeling</h3>
+<p>Rolling tea estates, cool mountain air, and stunning sunrise views.</p>
+<a href="https://en.wikipedia.org/wiki/Darjeeling" target="_blank">Explore</a>
+</div>
+</div>
+
+</div>
+
+<footer>
+© 2026 Travelling Agency | Designed by Dheeraj
+</footer>
+
+</body>
+</html>
